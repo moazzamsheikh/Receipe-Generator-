@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recipe Generator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Recipe Generator</h1>
+      <p class="tagline">Give me a few ingredients and a cuisine — I'll craft a tasty recipe.</p>
+    </header>
+
+    <section class="card form-card">
+      <label for="ingredients">Ingredients (comma separated)</label>
+      <input id="ingredients" placeholder="eg. chicken, garlic, lemon" />
+
+      <label for="cuisine">Cuisine</label>
+      <input id="cuisine" placeholder="eg. Italian, Mexican, Indian" />
+
+      <div class="controls">
+        <button id="generate" class="btn primary">Generate Recipe</button>
+        <button id="clear" class="btn">Clear</button>
+      </div>
+    </section>
+
+    <section class="card preview-card">
+      <h2>Live Preview</h2>
+      <div id="preview" class="preview">No input yet — enter ingredients to see the prompt preview.</div>
+    </section>
+
+    <section class="card results-card">
+      <h2>Result</h2>
+      <div id="result" class="result empty">No result yet</div>
+    </section>
+
+    <footer class="footnote">Powered by your Dead Friend</footer>
+  </main>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
